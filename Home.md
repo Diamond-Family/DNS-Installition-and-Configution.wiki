@@ -7,7 +7,7 @@ Steps for installation:
  
 ## 2.DNS configuration
 At first we should installed DNS role then Configure DNS.
-Steps for configuration:
+Steps for Configuration:
    1. 
 
 

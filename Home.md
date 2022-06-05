@@ -9,10 +9,10 @@ Steps for installation:
 At first we should installed DNS role then Configure DNS.
 Steps for Configuration:
    1. kghakdgwkudwekdhwk sdwbi
-keiwbcwekc dwkjwncwcnwkbcwebcekbcw kjwjb
-kwbckewbciwcm cknebwkb skecwdsk
-dwend,andljdlwed
-wds dwdnwd wwenwdk wd
+   2. keiwbcwekc dwkjwncwcnwkbcwebcekbcw kjwjb
+   3. kwbckewbciwcm cknebwkb skecwdsk
+   4. dwend,andljdlwed
+   5. wds dwdnwd wwenwdk wd
 
 
 

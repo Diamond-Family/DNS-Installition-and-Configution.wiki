@@ -18,7 +18,8 @@ Steps for Configuration:
    5.Give "name" and "Ip"
    6.And save it
    7.At the end Refresh server
-
+dns failure demages
+Multiple services such as websites, mail servers, proxy servers, etc. can be affected. 
 
 
 
